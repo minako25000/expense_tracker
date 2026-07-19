@@ -1,0 +1,8 @@
+# edsim51 generated files
+*.ser
+*.hex
+*.lst
+
+# OS files
+.DS_Store
+Thumbs.db
